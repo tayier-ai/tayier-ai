@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Tayier Nimait — Tayier IA — Applied AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#111C33"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)" opacity="0.55"/>
+  <circle cx="1050" cy="70" r="140" fill="#06B6D4" opacity="0.10"/>
+  <circle cx="150" cy="270" r="120" fill="#10B981" opacity="0.09"/>
+  <rect x="48" y="42" width="1104" height="236" rx="14" fill="#0F172A" fill-opacity="0.72" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="48" y="42" width="8" height="236" rx="4" fill="url(#accent)"/>
+
+  <text x="86" y="102" fill="#06B6D4" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2.4">TAYIER IA · APPLIED AI ENGINEERING · PARIS, FRANCE</text>
+  <text x="86" y="158" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="44" font-weight="800">Tayier Nimait</text>
+  <text x="86" y="198" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="21" font-weight="500">Applied AI Engineer · Independent Enterprise AI Benchmarks &amp; Production Systems</text>
+
+  <rect x="86" y="224" width="210" height="34" rx="8" fill="#06B6D4" fill-opacity="0.14" stroke="#06B6D4" stroke-opacity="0.5"/>
+  <text x="191" y="246" text-anchor="middle" fill="#67E8F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">tayier-ia.fr</text>
+
+  <rect x="312" y="224" width="246" height="34" rx="8" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.5"/>
+  <text x="435" y="246" text-anchor="middle" fill="#6EE7B7" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Deterministic &amp; MCP Systems</text>
+
+  <rect x="574" y="224" width="240" height="34" rx="8" fill="#1E293B" stroke="#334155"/>
+  <text x="694" y="246" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600">dev.to/tayier-ai</text>
+</svg>

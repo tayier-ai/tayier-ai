@@ -10,7 +10,8 @@
 *Conception de systèmes IA déterministes, passerelles MCP et benchmarks reproductibles orientés production PME & entreprise.*
 
 [![Portfolio tayier-ia.fr](https://img.shields.io/badge/Portfolio-tayier--ia.fr-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=black)](https://tayier-ia.fr)
-[![Benchmarks & Repos](https://img.shields.io/badge/Benchmarks-tayier--ai-10B981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tayier-ai?tab=repositories)
+[![Benchmarks Hub](https://img.shields.io/badge/Benchmarks%20Hub-6%20Studies-10B981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tayier-ai/enterprise-ai-benchmarks-2026)
+[![YouTube @tayier-ai](https://img.shields.io/badge/YouTube-@tayier--ai-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@tayier-ai)
 [![DEV.to Articles](https://img.shields.io/badge/DEV.to-tayier--ai-0F172A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/tayier-ai)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-tayier--dev--ai--data-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tayier-dev-ai-data/)
 
@@ -20,7 +21,8 @@
 
 ## Real-World Enterprise AI Benchmarks (2026)
 
-> *Évaluations reproductibles sur données métier réelles : coût total mesuré, latence, conformité RGPD/ZDR et résistance en production.*
+> *Évaluations reproductibles sur données métier réelles : coût total mesuré, latence, conformité RGPD/ZDR et résistance en production.*  
+> **👉 [Hub complet des 6 Études 2026 (`enterprise-ai-benchmarks-2026`)](https://github.com/tayier-ai/enterprise-ai-benchmarks-2026)** · **[Dernière étude : Grands Phares Déc. 2026 vs 8 Petits Champions](https://github.com/tayier-ai/enterprise-ai-benchmarks-2026/blob/main/studies/06_flagships_vs_small/article_en.md)** · **[▶️ Vidéo YouTube Étude 01 (FR)](https://www.youtube.com/watch?v=y7jvWqum6Oo)**
 
 <table>
   <tr>

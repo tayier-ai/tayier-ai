@@ -75,6 +75,18 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://dev.to/tayier-ai/claude-opus-56-vs-gpt-63-astra-i-tested-11-ai-models-on-real-invoices-same-score-54x-cheaper-25in"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Ftayier-ai%2Fenterprise-ai-benchmarks-2026%2Fmain%2Fstudies%2F06_flagships_vs_small%2Fmedia%2F00_cover_devto_1000x420_en_v9.jpg" alt="Claude Opus 5.6 vs GPT-6.3 Astra: I Tested 11 AI Models on Real Invoices (Same Score, 54 Cheaper)" width="100%" /></a><br/>
+      <h4><a href="https://dev.to/tayier-ai/claude-opus-56-vs-gpt-63-astra-i-tested-11-ai-models-on-real-invoices-same-score-54x-cheaper-25in">Claude Opus 5.6 vs GPT-6.3 Astra: I Tested 11 AI Models on Real Invoices (Same Score, 54 Cheaper)</a></h4>
+      <p><sub>2026-12-29</sub> &nbsp; `ai` · `llm` · `benchmark`</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://dev.to/tayier-ai/metas-muse-burned-500-million-tokens-in-5-days-field-audit-25-summary-corruption-and-the-fix-110i"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Ftayier-ai%2Fenterprise-ai-benchmarks-2026%2Fdf2c042%2Fstudies%2F48_audit_muse_500m_tokens%2Fmedia%2Fthumb_48_en_devto_1000x420.jpg" alt="Meta&#x27;s Muse Burned 500 Million Tokens in 5 Days: Field Audit, 25% Summary Corruption, and the Fix" width="100%" /></a><br/>
+      <h4><a href="https://dev.to/tayier-ai/metas-muse-burned-500-million-tokens-in-5-days-field-audit-25-summary-corruption-and-the-fix-110i">Meta&#x27;s Muse Burned 500 Million Tokens in 5 Days: Field Audit, 25% Summary Corruption, and the Fix</a></h4>
+      <p><sub>2026-12-29</sub> &nbsp; `ai` · `agents` · `llm`</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://dev.to/tayier-ai/building-a-rag-that-holds-what-the-maps-dont-show-2d6m"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8rgsxpvymgdjq3j51eg4.png" alt="Building a RAG That Holds: What the Maps Don&#x27;t Show" width="100%" /></a><br/>
       <h4><a href="https://dev.to/tayier-ai/building-a-rag-that-holds-what-the-maps-dont-show-2d6m">Building a RAG That Holds: What the Maps Don&#x27;t Show</a></h4>
       <p><sub>2026-12-25</sub> &nbsp; `tutorial` · `ai` · `rag`</p>
@@ -95,18 +107,6 @@
       <a href="https://dev.to/tayier-ai/can-we-really-trust-an-ai-with-our-operations-in-the-long-run-k29"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyh8pqo300824e5agfus4.png" alt="Can We Really Trust an AI With Our Operations in the Long Run?" width="100%" /></a><br/>
       <h4><a href="https://dev.to/tayier-ai/can-we-really-trust-an-ai-with-our-operations-in-the-long-run-k29">Can We Really Trust an AI With Our Operations in the Long Run?</a></h4>
       <p><sub>2026-12-21</sub> &nbsp; `ai` · `llm` · `agents`</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://dev.to/tayier-ai/can-we-entrust-an-ai-with-ongoing-financial-calculations-5a4c"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo7ge2kqoc9v9h91g7ejz.png" alt="Can We Entrust an AI with Ongoing Financial Calculations?" width="100%" /></a><br/>
-      <h4><a href="https://dev.to/tayier-ai/can-we-entrust-an-ai-with-ongoing-financial-calculations-5a4c">Can We Entrust an AI with Ongoing Financial Calculations?</a></h4>
-      <p><sub>2026-12-14</sub> &nbsp; `agents` · `ai` · `fintech`</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://dev.to/tayier-ai/you-cannot-eliminate-llm-hallucinations-here-is-how-to-contain-them-without-rewriting-your-systems-16k7"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Ftayier-ai%2Fmcp-tool-search-engineering-case-study%2Fmain%2Fassets%2Fimages%2Fcover_article_30_en_v1_2026-12-07.jpg" alt="You Cannot Eliminate LLM Hallucinations—Here Is How to Contain Them Without Rewriting Your Systems" width="100%" /></a><br/>
-      <h4><a href="https://dev.to/tayier-ai/you-cannot-eliminate-llm-hallucinations-here-is-how-to-contain-them-without-rewriting-your-systems-16k7">You Cannot Eliminate LLM Hallucinations—Here Is How to Contain Them Without Rewriting Your Systems</a></h4>
-      <p><sub>2026-12-07</sub> &nbsp; `ai` · `mcp` · `architecture`</p>
     </td>
   </tr>
 </table>
